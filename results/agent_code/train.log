@@ -1,0 +1,7 @@
+
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+0/40 success 0 0.0 min
+10/40 success 0 0.3 min
+20/40 success 0 0.6 min
+30/40 success 0 0.8 min
+RESULT agent_code: task_success=0.0 status=ok 

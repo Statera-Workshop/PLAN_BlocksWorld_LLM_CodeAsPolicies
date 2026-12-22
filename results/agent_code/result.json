@@ -1,0 +1,30 @@
+{
+  "model": "agent_code",
+  "group": "AGENT",
+  "stage": "S-run",
+  "metric": "task_success",
+  "value": 0.0,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.135
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 12:16:59",
+  "extra": {
+    "item": "CodeAsPolicies",
+    "llm": "Qwen/Qwen2.5-3B-Instruct",
+    "tasks": 40,
+    "random_success": 0.085,
+    "parse_rate": 1.0,
+    "mean_optimal_len": 3.65,
+    "min_per_task": 0.026,
+    "peak_vram_gb": 5.88,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.019,
+  "end": "2026-12-17 12:18:08"
+}

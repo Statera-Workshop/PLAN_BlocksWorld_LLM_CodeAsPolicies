@@ -1,0 +1,82 @@
+{
+  "model": "agent7b_code",
+  "group": "AGENT",
+  "stage": "S-run",
+  "metric": "task_success",
+  "value": 0.0,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.135
+  },
+  "status": "fail",
+  "reason": "parse_rate 0.78 < 0.8",
+  "start": "2026-12-18 12:53:30",
+  "extra": {
+    "item": "CodeAsPolicies",
+    "llm": "Qwen/Qwen2.5-7B-Instruct",
+    "tasks": 40,
+    "random_success": 0.085,
+    "parse_rate": 0.775,
+    "mean_optimal_len": 3.65,
+    "min_per_task": 0.017,
+    "four_bit": true,
+    "transcripts": [
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nmove(E, C)\nmove(D, table)\nmove(B, D)\nmove(A, table)\nmove(C, D)\nmove(A, B)\nmove(D, C)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nif not is_clear(A):\n    move(A, B)\nmove(C, A)\nmove(B, table)\nmove(C, B)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nif is_clear(D):\n    move(D, table)\nmove(B, table)\nmove(C, B)\nmove(D, C)\nmove(B, A)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "move(C, table)\nmove(B, table)\nmove(D, table)\nmove(A, table)"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nmove(C, table)\nmove(A, B)\nmove(table, A)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "move(A, table)\nmove(C, B)"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nmove(D, B)\nmove(A, C)\nmove(D, E)\nmove(A, B)\nmove(C, table)\nmove(A, table)\nmove(C, A)\nmove(E, C)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nif is_clear(B):\n    move(B, C)\nmove(A, table)\nif is_clear(B):\n    move(B, D)\nmove(C, A)\nif is_clear(B):\n    move(B, D)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nmove(B, table)\nmove(A, table)\nmove(D, table)\nmove(E, A)\nmove(A, C)\nmove(B, D)\nmove(C, table)\nmove(E, C)\n```"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "move B table\nmove A C\nmove B C\nmove A table\nmove B table\nmove C B"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "move(B, A)\nmove(D, C)\nmove(A, table)\nmove(B, C)\nmove(E, D)\nmove(C, A)"
+      },
+      {
+        "prompt_tail": "ng on it can be moved, onto the table or onto another clear block.\nWrite Python code (no imports, no function definitions needed) that solves the task by calling move(x, y) with block names as strings, 'table' for the table. You may use is_clear(x) and on(x) (returns what x is on). Output only code.",
+        "answer": "```python\nmove(B, table)\nmove(D, table)\nmove(C, A)\nmove(B, C)\nmove(E, D)\nmove(C, table)\nmove(A, E)\n```"
+      }
+    ],
+    "prompt": "v2: one worked example + scene notation note",
+    "peak_vram_gb": 5.82,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.015,
+  "end": "2026-12-18 12:54:23"
+}

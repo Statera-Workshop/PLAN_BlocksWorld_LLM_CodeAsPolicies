@@ -1,0 +1,12 @@
+
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.80s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.07s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.31s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.03s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.06s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+0/40 success 0 0.0 min
+10/40 success 0 0.2 min
+20/40 success 0 0.3 min
+30/40 success 0 0.5 min
+RESULT agent7b_code: task_success=0.0 status=fail parse_rate 0.78 < 0.8
